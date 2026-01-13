@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "626532400990",
+    "project_id": "fixs-56b09",
+    "storage_bucket": "fixs-56b09.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:626532400990:android:e4afa37f0a611817c4d9cf",
+        "android_client_info": {
+          "package_name": "com.bhoomitechzone.fixsvendor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkuJM9jugVvKLzHk1JdNGVRwcKmB25RKY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:626532400990:android:0c33064945d35c77c4d9cf",
+        "android_client_info": {
+          "package_name": "com.bhoomitechzone2.fixs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkuJM9jugVvKLzHk1JdNGVRwcKmB25RKY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
